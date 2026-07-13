@@ -1,0 +1,30 @@
+# macOS and editor files
+.DS_Store
+.vscode/
+.idea/
+*~
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Raw and downloaded datasets are intentionally kept out of Git.
+# The small README files document what each directory expects.
+hw1/data/*
+!hw1/data/README.md
+hw3/data/*
+!hw3/data/README.md
+
+# Course allocation files contain student identifiers.
+hw3/second_third_factor_rand.csv
+
+# Generated or accidental artifacts
+hw1/JEM092_HW_1.html
+hw1/scripts/\\
+hw3/scripts/*.csv
+
